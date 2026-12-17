@@ -1,19 +1,19 @@
 # Chỉ các gói authn-service thực sự import (cùng phiên bản với authn-service/requirements.txt).
 # File gốc chứa nhiều gói cố ý cũ/không dùng (PyGObject, pycrypto, cryptography 2.6.1...) cho lab
 # Dependabot và không build được trên Python hiện đại, nên giữ nguyên file gốc và dùng file này cho image.
-Flask==1.1.2
-Flask-Cors==3.0.8
-Werkzeug==1.0.1
-Jinja2==2.11.2
+Flask==3.1.3
+Flask-Cors==6.0.0
+Werkzeug==3.1.9
+Jinja2==3.1.6
 MarkupSafe==1.1.1
 itsdangerous==1.1.0
 click==7.1.2
-requests==2.24.0
-certifi==2020.6.20
+requests==2.33.0
+certifi==2026.10.18
 chardet==3.0.4
-idna==2.10
-urllib3==1.25.11
+idna==3.15
+urllib3==2.8.0
 six==1.12.0
-PyJWT==1.7.1
-python-dotenv==0.15.0
-gunicorn==20.1.0
+PyJWT==2.15.0
+python-dotenv==1.2.2
+gunicorn==22.0.0
